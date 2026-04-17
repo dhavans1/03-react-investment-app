@@ -32,7 +32,7 @@ export default function InvInput({
   }
 
   return (
-    <div className="input-group">
+    <section id="user-input" className="input-group">
       {invInputInfo.map((inp, i) => (
         <div key={`input container + ${i}`}>
           <label key={`input label + ${i}`} htmlFor={inp.id}>
@@ -48,6 +48,6 @@ export default function InvInput({
           />
         </div>
       ))}
-    </div>
+    </section>
   );
 }

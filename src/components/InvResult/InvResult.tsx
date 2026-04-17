@@ -12,7 +12,7 @@ export default function InvResult({ invInput }: { invInput: IInvInput }) {
     v.invCap = v.valueEndOfYear - v.totalInterest;
   });
   return (
-    <>
+    <section>
       {invResult.length && (
         <table id="result">
           <thead>
@@ -48,6 +48,6 @@ export default function InvResult({ invInput }: { invInput: IInvInput }) {
           </tbody>
         </table>
       )}
-    </>
+    </section>
   );
 }
