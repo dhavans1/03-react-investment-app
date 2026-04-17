@@ -1,5 +1,5 @@
 import { resTableHeaders } from "../../constants/constant";
-import type { IInvInput } from "../../interfaces/invInpu.interface";
+import type { IInvInput } from "../../interfaces/invInput.interface";
 import type { IInvResult } from "../../interfaces/invResult.interface";
 import { calculateInvestmentResults, formatter } from "../../utils/investment";
 

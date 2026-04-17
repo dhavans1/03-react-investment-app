@@ -3,7 +3,7 @@ import "./App.css";
 import InvInput from "./components/InvInput/InvInput";
 import InvResult from "./components/InvResult/InvResult";
 import { useState } from "react";
-import type { IInvInput } from "./interfaces/invInpu.interface";
+import type { IInvInput } from "./interfaces/invInput.interface";
 
 function App() {
   const [invInput, setInvInput] = useState<IInvInput>({

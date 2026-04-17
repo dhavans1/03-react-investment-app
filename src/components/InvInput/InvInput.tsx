@@ -1,6 +1,5 @@
-import type React from "react";
 import { invInputInfo } from "../../constants/constant";
-import type { IInvInput } from "../../interfaces/invInpu.interface";
+import type { IInvInput } from "../../interfaces/invInput.interface";
 
 export default function InvInput({
   initInput,
